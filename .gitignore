@@ -1,0 +1,19 @@
+# Local & OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Android build outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/www/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Auto-push watcher logs
+.auto-push.log

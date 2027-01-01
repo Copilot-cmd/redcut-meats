@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#FFF3EF"/>
+  <g stroke="#F6CFC4" stroke-width="1.5">
+    <line x1="0" y1="150" x2="800" y2="150"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="450" x2="800" y2="450"/>
+    <line x1="200" y1="0" x2="200" y2="600"/>
+    <line x1="400" y1="0" x2="400" y2="600"/>
+    <line x1="600" y1="0" x2="600" y2="600"/>
+  </g>
+  <!-- Crisp 2D matte black bowl + ruby goat keema mound -->
+  <ellipse cx="408" cy="402" rx="220" ry="44" fill="#0A0A0A" opacity="0.18"/>
+  <path d="M225 320 C225 215, 310 150, 400 150 C490 150, 575 215, 575 320 Z" fill="#B82511" stroke="#0A0A0A" stroke-width="6"/>
+  <!-- Fine mince texture strokes -->
+  <g fill="none" stroke-linecap="round" stroke-width="6">
+    <path d="M285 268 q12 -14 26 0 t26 0 t26 0" stroke="#E04E37"/>
+    <path d="M375 245 q12 -14 26 0 t26 0 t26 0" stroke="#EC6B55"/>
+    <path d="M310 218 q10 -12 22 0 t22 0 t22 0" stroke="#F0806D"/>
+    <path d="M402 204 q10 -12 22 0 t22 0" stroke="#D93D26"/>
+    <path d="M262 302 q12 -13 24 0 t26 0 t26 0 t26 0 t26 0 t26 0 t26 0" stroke="#D63B24"/>
+    <path d="M325 280 q10 -12 22 0 t22 0 t22 0 t22 0 t22 0" stroke="#F28A78"/>
+    <path d="M448 265 q10 -12 22 0 t22 0 t22 0" stroke="#E55C46"/>
+    <path d="M342 184 q9 -10 20 0 t20 0 t20 0" stroke="#F59D8E"/>
+  </g>
+  <!-- Matte black shallow ceramic bowl -->
+  <path d="M180 315 L620 315 C612 405, 520 442, 400 442 C280 442, 188 405, 180 315 Z" fill="#141414" stroke="#0A0A0A" stroke-width="6"/>
+  <rect x="176" y="304" width="448" height="22" rx="11" fill="#2A2A2A" stroke="#0A0A0A" stroke-width="5"/>
+  <!-- Crisp black butcher spec stamp -->
+  <rect x="235" y="476" width="320" height="58" rx="6" fill="#0A0A0A"/>
+  <text x="395" y="502" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="18" letter-spacing="2" fill="#FFFFFF">FRESH GOAT KEEMA</text>
+  <text x="395" y="523" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="12" letter-spacing="2" fill="#FF9F8E">BONELESS • DOUBLE MINCED</text>
+</svg>

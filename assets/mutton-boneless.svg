@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#FFF3EF"/>
+  <!-- Subtle crisp 2D grid background -->
+  <g stroke="#F6CFC4" stroke-width="1.5">
+    <line x1="0" y1="150" x2="800" y2="150"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="450" x2="800" y2="450"/>
+    <line x1="200" y1="0" x2="200" y2="600"/>
+    <line x1="400" y1="0" x2="400" y2="600"/>
+    <line x1="600" y1="0" x2="600" y2="600"/>
+  </g>
+  <!-- Crisp 2D butcher tray shadow & silhouette -->
+  <rect x="172" y="122" width="470" height="340" rx="22" fill="#0A0A0A"/>
+  <rect x="160" y="110" width="470" height="340" rx="22" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="6"/>
+  <!-- Stylized 2D hand-cut boneless ruby goat meat cubes -->
+  <g stroke="#0A0A0A" stroke-width="5" stroke-linejoin="round">
+    <path d="M235 205 L315 185 L350 235 L315 290 L235 275 Z" fill="#C92B14"/>
+    <path d="M245 215 L308 200 L332 232" fill="none" stroke="#F07C67" stroke-width="4" stroke-linecap="round"/>
+    <path d="M365 182 L455 170 L488 232 L440 282 L362 260 Z" fill="#B52411"/>
+    <path d="M378 196 L445 187 L465 225" fill="none" stroke="#EB725C" stroke-width="4" stroke-linecap="round"/>
+    <path d="M500 202 L565 190 L585 255 L540 302 L485 275 Z" fill="#D4351C"/>
+    <path d="M250 305 L345 298 L368 362 L318 402 L240 375 Z" fill="#BD2712"/>
+    <path d="M262 318 L330 314 L346 355" fill="none" stroke="#EC7762" stroke-width="4" stroke-linecap="round"/>
+    <path d="M385 302 L478 292 L508 358 L452 405 L380 378 Z" fill="#D4351C"/>
+    <path d="M398 315 L464 307 L484 352" fill="none" stroke="#F38D7B" stroke-width="4" stroke-linecap="round"/>
+    <path d="M518 318 L572 310 L584 370 L535 395 L502 365 Z" fill="#A9200E"/>
+  </g>
+  <!-- Crisp black butcher spec stamp -->
+  <rect x="235" y="476" width="320" height="58" rx="6" fill="#0A0A0A"/>
+  <text x="395" y="502" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="18" letter-spacing="2" fill="#FFFFFF">100% BONELESS GOAT</text>
+  <text x="395" y="523" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="12" letter-spacing="2" fill="#FF9F8E">HAND-TRIMMED LEAN CUBES</text>
+</svg>

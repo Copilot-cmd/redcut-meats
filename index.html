@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RedCut — Fresh Raw Chicken, Fish &amp; Mutton | Bone-In &amp; Boneless</title>
+  <meta name="description" content="Order fresh, chilled raw chicken, fish, seafood, and goat mutton online. Choose easily between With Bone and Boneless cuts at fair, clearly labeled prices." />
+  <meta name="theme-color" content="#E03A1F" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="RedCut" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#catalog-start">Skip to meat catalog</a>
+
+  <!-- Top Utility Strip -->
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <div class="utility-bar__group">
+        <span class="utility-item">0–4°C Chilled Delivery in 90 Mins</span>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <span class="utility-item">Cut Fresh After You Order</span>
+        <span class="utility-sep hide-sm" aria-hidden="true">|</span>
+        <span class="utility-item hide-sm">No Antibiotics or Preservatives</span>
+      </div>
+      <div class="utility-bar__group">
+        <span class="utility-item"><strong>FREE DELIVERY</strong> above ₹499</span>
+        <span class="utility-sep hide-sm" aria-hidden="true">|</span>
+        <span class="utility-item hide-sm">FSSAI #11226334009812</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <!-- Brand -->
+      <a href="#top" class="brand" id="brand-home" aria-label="RedCut Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+            <path d="M5 5h10l3 5-1 5H5V5z" fill="#E03A1F" stroke="#FFFFFF" />
+            <circle cx="8.5" cy="8.5" r="1.1" fill="#FFFFFF" stroke="none" />
+            <path d="M5 15v5" stroke="#FFFFFF" stroke-width="2.5" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">RedCut</span>
+          <span class="brand-tag">FRESH MEAT</span>
+        </span>
+      </a>
+
+      <!-- Delivery Pincode Button -->
+      <button type="button" class="location-btn" id="open-location-btn" aria-haspopup="dialog" aria-controls="location-modal">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z" />
+          <circle cx="12" cy="10" r="2.5" />
+        </svg>
+        <span class="location-btn__text">
+          <strong id="header-city">Bengaluru · 560038</strong>
+          <small id="header-eta">90 min delivery</small>
+        </span>
+      </button>
+
+      <!-- Functional Search Bar -->
+      <div class="search-wrap" role="search" id="search-wrap">
+        <form class="search-form" id="search-form" autocomplete="off">
+          <label for="search-input" class="sr-only">Search chicken, fish, mutton, bone or boneless cuts</label>
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-4-4" />
+            </svg>
+          </span>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Search chicken, fish, mutton, boneless, curry cut..."
+            aria-autocomplete="list"
+            aria-controls="search-dropdown"
+            aria-expanded="false"
+          />
+          <button type="button" class="search-clear" id="search-clear-btn" aria-label="Clear search" hidden>&times;</button>
+          <button type="submit" class="search-submit">SEARCH</button>
+        </form>
+
+        <!-- Instant Search Suggestions Dropdown -->
+        <div class="search-dropdown" id="search-dropdown" role="listbox" aria-label="Search suggestions" hidden></div>
+      </div>
+
+      <!-- Header Actions -->
+      <nav class="header-actions" aria-label="Account and Cart">
+        <button type="button" class="icon-btn" id="open-saved-btn" aria-label="Show saved items">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M12 20s-7.5-4.7-9.2-9C1.6 7.8 3.6 4.5 7 4.5c2 0 3.7 1.1 5 2.7 1.3-1.6 3-2.7 5-2.7 3.4 0 5.4 3.3 4.2 6.5-1.7 4.3-9.2 9-9.2 9z" />
+          </svg>
+          <span class="icon-btn__label hide-md">Saved</span>
+          <span class="count-pill" id="saved-count">0</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="open-orders-btn" aria-haspopup="dialog" aria-controls="orders-modal" aria-label="My orders">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <rect x="4" y="3" width="16" height="18" rx="1" />
+            <path d="M8 8h8M8 12h8M8 16h5" />
+          </svg>
+          <span class="icon-btn__label hide-md">Orders</span>
+          <span class="count-pill" id="orders-count">0</span>
+        </button>
+
+        <button type="button" class="cart-btn" id="open-cart-btn" aria-haspopup="dialog" aria-controls="cart-drawer">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M3 4h2l2.4 10.5a1 1 0 0 0 1 .8h9.8a1 1 0 0 0 1-.8L21 7H6" />
+            <circle cx="9.5" cy="19.5" r="1.4" fill="currentColor" />
+            <circle cx="17.5" cy="19.5" r="1.4" fill="currentColor" />
+          </svg>
+          <span class="cart-btn__meta">
+            <strong id="header-cart-total">₹0</strong>
+            <small id="header-cart-count">0 items</small>
+          </span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Band: Bold Tangerine-Red & Crisp White 2D Split -->
+    <section class="hero" aria-label="Fresh raw meat storefront introduction">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__badges">
+            <span class="label-black">FRESH &bull; RAW &bull; CHILLED 0–4°C</span>
+            <span class="label-black label-black--outline">BONE-IN &amp; BONELESS</span>
+          </div>
+          <h1 class="hero__title">Fresh raw meat, cut your way — bone or boneless.</h1>
+          <p class="hero__subtitle">
+            Hand-trimmed farm chicken, daily-catch river &amp; sea fish, and tender goat mutton. Fair, clearly labeled prices with zero hidden charges.
+          </p>
+          <div class="hero__ctas">
+            <button type="button" class="btn btn-black" id="hero-bone-btn">Shop With Bone (7)</button>
+            <button type="button" class="btn btn-white" id="hero-boneless-btn">Shop Boneless (9)</button>
+            <a href="#price-list" class="hero__link">View Price Sheet &darr;</a>
+          </div>
+          <div class="hero__prices" aria-label="Starting prices">
+            <span class="price-chip"><span class="label-black">CHICKEN</span> from <strong>₹149</strong>/500g</span>
+            <span class="price-chip"><span class="label-black">FISH</span> from <strong>₹199</strong>/500g</span>
+            <span class="price-chip"><span class="label-black">MUTTON</span> from <strong>₹229</strong>/500g</span>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero-card">
+            <div class="hero-collage" aria-label="Fresh raw chicken, fish, prawns, and goat mutton">
+              <div class="hero-tile">
+                <img src="./assets/chicken-curry-bone.jpg" alt="Fresh raw chicken curry cut with bone" />
+                <span class="label-black label-black--sm hero-tile__label">CHICKEN</span>
+              </div>
+              <div class="hero-tile">
+                <img src="./assets/fish-rohu-bone.jpg" alt="Fresh raw Rohu fish steaks with bone" />
+                <span class="label-black label-black--sm hero-tile__label">FISH STEAKS</span>
+              </div>
+              <div class="hero-tile">
+                <img src="./assets/mutton-curry-bone.jpg" alt="Fresh raw goat mutton curry cut" />
+                <span class="label-black label-black--sm hero-tile__label">GOAT MUTTON</span>
+              </div>
+              <div class="hero-tile">
+                <img src="./assets/combo-pack.jpg" alt="Assorted chicken, fish steaks, and tiger prawns combo in matte black trays" />
+                <span class="label-black label-black--sm hero-tile__label">COMBO TRAYS</span>
+              </div>
+            </div>
+            <div class="hero-card__caption">
+              <span class="label-black">100% HALAL &amp; HYGIENIC</span>
+              <span class="hero-card__meta">Cleaned, trimmed &amp; sealed after your order</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip: Crisp White 2D Blocks -->
+    <section class="trust-strip" aria-label="Freshness guarantees">
+      <div class="container trust-strip__grid">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">01</span>
+          <div>
+            <strong>Cut After Order</strong>
+            <p>Never frozen, never pre-packed overnight.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">02</span>
+          <div>
+            <strong>0–4°C Cold Chain</strong>
+            <p>Chilled insulated boxes right to your door.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">03</span>
+          <div>
+            <strong>Bone or Boneless</strong>
+            <p>Every category split cleanly for easy choosing.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">04</span>
+          <div>
+            <strong>Fair Labeled Prices</strong>
+            <p>Per-pack &amp; per-kg rates printed in solid black.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Master Category & Bone/Boneless Filter Bar (Static) -->
+    <section class="filter-bar" id="catalog-start" aria-label="Browse categories and filter by bone type">
+      <div class="container">
+        <div class="filter-bar__top">
+          <!-- Category Nav Pills -->
+          <div class="filter-group" role="tablist" aria-label="Meat categories">
+            <button type="button" class="cat-pill is-active" data-category="all" role="tab" aria-selected="true">All Cuts</button>
+            <button type="button" class="cat-pill" data-category="chicken" role="tab" aria-selected="false">Chicken</button>
+            <button type="button" class="cat-pill" data-category="fish" role="tab" aria-selected="false">Fish &amp; Seafood</button>
+            <button type="button" class="cat-pill" data-category="mutton" role="tab" aria-selected="false">Mutton</button>
+            <button type="button" class="cat-pill" data-category="combos" role="tab" aria-selected="false">Value Combos</button>
+          </div>
+
+          <!-- Global Bone vs Boneless Selector -->
+          <div class="bone-switch" role="group" aria-label="Global bone or boneless filter">
+            <span class="bone-switch__label">CUT TYPE:</span>
+            <button type="button" class="bone-btn is-active" data-bone="all" aria-pressed="true">All</button>
+            <button type="button" class="bone-btn" data-bone="bone-in" aria-pressed="false">With Bone</button>
+            <button type="button" class="bone-btn" data-bone="boneless" aria-pressed="false">Boneless</button>
+          </div>
+        </div>
+
+        <div class="filter-bar__bottom">
+          <!-- Quick Search Tags -->
+          <div class="quick-tags" aria-label="Popular searches">
+            <span class="quick-tags__label">QUICK SEARCH:</span>
+            <button type="button" class="quick-tag" data-search-term="boneless chicken">Boneless Chicken</button>
+            <button type="button" class="quick-tag" data-search-term="curry cut">Curry Cut</button>
+            <button type="button" class="quick-tag" data-search-term="rohu">Rohu Fish</button>
+            <button type="button" class="quick-tag" data-search-term="prawns">Prawns</button>
+            <button type="button" class="quick-tag" data-search-term="keema">Keema</button>
+            <button type="button" class="quick-tag" data-search-term="biryani">Biryani Cut</button>
+            <button type="button" class="quick-tag" data-max-price="250">Under ₹250</button>
+          </div>
+
+          <!-- Sort & Saved Filter -->
+          <div class="sort-controls">
+            <button type="button" class="saved-toggle" id="saved-only-toggle" aria-pressed="false">
+              &hearts; Saved Only
+            </button>
+            <label for="sort-select" class="sr-only">Sort products</label>
+            <select id="sort-select" class="sort-select">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="discount-desc">Biggest Discount</option>
+              <option value="protein-desc">Highest Protein</option>
+            </select>
+            <span class="label-black result-count-badge" id="global-count-badge">17 CUTS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Status / Search Results Banner -->
+    <section class="search-status-band" id="search-status-band" hidden aria-live="polite">
+      <div class="container search-status__inner">
+        <div id="search-status-text"></div>
+        <div class="search-status__actions">
+          <button type="button" class="btn btn-sm btn-white" id="show-opposite-bone-btn" hidden></button>
+          <button type="button" class="btn btn-sm btn-black" id="reset-filters-btn">Reset All Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Catalog Container: Sections with per-section Bone/Boneless switches -->
+    <div id="catalog-sections"></div>
+
+    <!-- Bone vs Boneless Interactive Guide Band -->
+    <section class="guide-band" id="cut-guide" aria-label="Compare With Bone and Boneless meat">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="label-black">BUYER'S GUIDE</span>
+            <h2>With Bone vs. Boneless — Pick the Right Cut</h2>
+            <p class="section-sub">Both options are trimmed fresh to order. Choose based on the dish, cooking time, and budget.</p>
+          </div>
+        </div>
+
+        <div class="guide-grid">
+          <article class="guide-card guide-card--bone">
+            <div class="guide-card__top">
+              <span class="label-black">◆ WITH BONE</span>
+              <span class="guide-card__range">₹285 – ₹898 / kg</span>
+            </div>
+            <h3>Deeper Flavor &amp; Best Value</h3>
+            <ul class="guide-list">
+              <li>Natural marrow &amp; collagen make gravies richer and more aromatic.</li>
+              <li>Costs <strong>20–35% less</strong> per kilogram than equivalent boneless cuts.</li>
+              <li>Stays juicier during slow simmering, pressure cooking, and roasting.</li>
+              <li><strong>Best for:</strong> Home curries, biryani, fish fry steaks, mutton rogan josh, paya soup.</li>
+            </ul>
+            <button type="button" class="btn btn-black" id="guide-bone-btn">Browse All With-Bone Cuts (7)</button>
+          </article>
+
+          <article class="guide-card guide-card--boneless">
+            <div class="guide-card__top">
+              <span class="label-black">● BONELESS</span>
+              <span class="guide-card__range">₹399 – ₹958 / kg (Prawns ₹629/500g)</span>
+            </div>
+            <h3>100% Edible &amp; Quick to Cook</h3>
+            <ul class="guide-list">
+              <li>Zero waste — every gram goes straight onto the plate.</li>
+              <li>Cooks evenly in <strong>10–15 minutes</strong> for weeknight meals and meal prep.</li>
+              <li>Ideal for high-protein diets, kids' meals, and fork-tender bites.</li>
+              <li><strong>Best for:</strong> Tikka, stir-fry, keema, fish fingers, prawn masala, salads.</li>
+            </ul>
+            <button type="button" class="btn btn-tangerine" id="guide-boneless-btn">Browse All Boneless Cuts (9)</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparent Price Reference Sheet -->
+    <section class="price-sheet-band" id="price-list" aria-label="Today's raw meat price sheet">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="label-black">PRICE TRANSPARENCY</span>
+            <h2>Today's Fair Market Price List</h2>
+            <p class="section-sub">Every pack is weighed cleanly after trimming. Click <strong>+ Add</strong> directly from the sheet.</p>
+          </div>
+          <div class="bone-switch" role="group" aria-label="Filter price sheet by bone type">
+            <button type="button" class="sheet-filter-btn is-active" data-sheet-bone="all">All</button>
+            <button type="button" class="sheet-filter-btn" data-sheet-bone="bone-in">With Bone</button>
+            <button type="button" class="sheet-filter-btn" data-sheet-bone="boneless">Boneless</button>
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th>Cut Name</th>
+                <th>Category</th>
+                <th>Cut Type</th>
+                <th>Standard Pack</th>
+                <th>Price / Pack</th>
+                <th>Rate / kg</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="price-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews & FAQ -->
+    <section class="info-band" aria-label="Customer reviews and frequently asked questions">
+      <div class="container info-grid">
+        <div>
+          <span class="label-black">REVIEWS</span>
+          <h2 class="info-heading">What Home Cooks Say</h2>
+          <div class="reviews-stack">
+            <article class="review-card">
+              <div class="review-card__top">
+                <strong>Ananya R. · Bengaluru</strong>
+                <span class="label-black">5.0 ★</span>
+              </div>
+              <p>"Love how easy it is to switch between With Bone curry cut and Boneless breast inside the chicken section. Cleanest packing I've received and genuinely fair prices."</p>
+            </article>
+            <article class="review-card">
+              <div class="review-card__top">
+                <strong>Karthik M. · Hyderabad</strong>
+                <span class="label-black">4.9 ★</span>
+              </div>
+              <p>"The goat mutton curry cut was tender in 3 whistles and cost ₹50 less than other apps. The bold black labels make checking weight and price super quick."</p>
+            </article>
+            <article class="review-card">
+              <div class="review-card__top">
+                <strong>Priya S. · Pune</strong>
+                <span class="label-black">5.0 ★</span>
+              </div>
+              <p>"Search is instant — typed 'rohu' and 'prawns' and both showed up cleanly with per-kg price. Zero fishy odor and delivered chilled in 75 minutes."</p>
+            </article>
+          </div>
+        </div>
+
+        <div>
+          <span class="label-black">FAQ</span>
+          <h2 class="info-heading">Quick Answers</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Is the meat fresh or frozen?</summary>
+              <p>Every order is cut, cleaned, and sealed fresh after you confirm checkout, then transported strictly between 0°C and 4°C — never frozen.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How is weight measured for Bone-In vs Boneless?</summary>
+              <p>Weights shown (250g, 500g, 1kg) are exact <strong>net weights after cleaning and trimming</strong>, so you never pay for inedible scraps or gills.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What are your delivery charges?</summary>
+              <p>Delivery is <strong>FREE</strong> on orders of ₹499 or above. For smaller orders, a flat ₹29 chilled delivery fee applies. Try promo codes <code>FRESH10</code>, <code>FIRST50</code>, or <code>BONELESS</code> in the cart!</p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I change pack sizes before adding to cart?</summary>
+              <p>Yes — use the 250g, 500g, or 1kg buttons directly on any product card or inside the Quick View popup. Larger 1kg packs automatically include a built-in value discount.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Solid Black Footer with Tangerine-Red Accents -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand brand--footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 5h10l3 5-1 5H5V5z" fill="#E03A1F" stroke="#FFFFFF" />
+              <circle cx="8.5" cy="8.5" r="1.1" fill="#FFFFFF" stroke="none" />
+              <path d="M5 15v5" stroke="#FFFFFF" stroke-width="2.5" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">RedCut</span>
+            <span class="brand-tag brand-tag--red">FRESH MEAT</span>
+          </span>
+        </div>
+        <p class="footer-copy">
+          Direct-from-farm raw chicken, daily-catch seafood, and tender goat mutton. Transparent pricing, simple 2D ordering, zero fuss.
+        </p>
+        <p class="footer-meta">Open Daily: 6:30 AM – 10:30 PM &bull; Support: 1800-120-7332</p>
+      </div>
+
+      <div>
+        <h4>Shop Categories</h4>
+        <ul class="footer-links">
+          <li><button type="button" data-footer-cat="chicken">Fresh Chicken</button></li>
+          <li><button type="button" data-footer-cat="fish">Fish &amp; Seafood</button></li>
+          <li><button type="button" data-footer-cat="mutton">Tender Mutton</button></li>
+          <li><button type="button" data-footer-cat="combos">Value Combos</button></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Shop By Cut</h4>
+        <ul class="footer-links">
+          <li><button type="button" data-footer-bone="bone-in">With Bone Cuts</button></li>
+          <li><button type="button" data-footer-bone="boneless">Boneless Cuts</button></li>
+          <li><a href="#price-list">Today's Price Sheet</a></li>
+          <li><a href="#cut-guide">Bone vs Boneless Guide</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Weekend Price Drops</h4>
+        <p class="footer-copy">Get fresh catch alerts &amp; member promo codes (no spam).</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input type="email" id="newsletter-email" placeholder="you@example.com" required />
+          <button type="submit" class="btn btn-tangerine btn-sm">JOIN</button>
+        </form>
+        <p class="newsletter-msg" id="newsletter-msg" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <span>&copy; 2027 RedCut Fresh Meats Pvt. Ltd. Demo storefront — local data persisted in browser storage.</span>
+        <span>Demo Promo Codes: <strong>FRESH10</strong> &bull; <strong>FIRST50</strong> &bull; <strong>BONELESS</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Backdrop (shared static overlay) -->
+  <div class="overlay" id="overlay" hidden></div>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-title" hidden>
+    <button type="button" class="modal-close" data-close-modal="product-modal" aria-label="Close product details">&times;</button>
+    <div id="product-modal-body"></div>
+  </div>
+
+  <!-- Location / Pincode Modal -->
+  <div class="modal modal--sm" id="location-modal" role="dialog" aria-modal="true" aria-labelledby="location-modal-title" hidden>
+    <button type="button" class="modal-close" data-close-modal="location-modal" aria-label="Close location selector">&times;</button>
+    <div class="modal-pad">
+      <span class="label-black">DELIVERY ZONE</span>
+      <h2 id="location-modal-title" class="modal-title">Check Delivery Availability</h2>
+      <p class="modal-desc">Enter your 6-digit pincode or pick a city zone to view live delivery ETA.</p>
+      <form id="pincode-form" class="pincode-form">
+        <label for="pincode-input" class="sr-only">6-digit pincode</label>
+        <input type="text" id="pincode-input" maxlength="6" inputmode="numeric" pattern="[0-9]{6}" placeholder="e.g. 560038" required />
+        <button type="submit" class="btn btn-black">CHECK</button>
+      </form>
+      <p class="pincode-feedback" id="pincode-feedback" aria-live="polite"></p>
+      <div class="city-presets">
+        <span class="quick-tags__label">QUICK PICK CITY:</span>
+        <div class="city-presets__grid" id="city-presets-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Orders History Modal -->
+  <div class="modal" id="orders-modal" role="dialog" aria-modal="true" aria-labelledby="orders-modal-title" hidden>
+    <button type="button" class="modal-close" data-close-modal="orders-modal" aria-label="Close orders">&times;</button>
+    <div class="modal-pad">
+      <span class="label-black">ORDER HISTORY</span>
+      <h2 id="orders-modal-title" class="modal-title">My Orders</h2>
+      <div id="orders-list-body"></div>
+    </div>
+  </div>
+
+  <!-- Cart & Checkout Drawer (Static Slide Panel) -->
+  <aside class="drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" hidden>
+    <div class="drawer__header">
+      <div>
+        <span class="label-black">YOUR BASKET</span>
+        <h2 id="cart-drawer-title">Order Summary</h2>
+      </div>
+      <button type="button" class="modal-close modal-close--inline" id="close-cart-btn" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div class="drawer__delivery-bar" id="free-delivery-bar"></div>
+
+    <!-- Step 1: Cart Items -->
+    <div class="drawer__body" id="cart-items-view"></div>
+
+    <!-- Step 2: Checkout Form -->
+    <div class="drawer__body" id="checkout-view" hidden>
+      <button type="button" class="back-link" id="back-to-cart-btn">&larr; Back to Cart Items</button>
+      <h3 class="checkout-heading">Delivery Details</h3>
+      <form id="checkout-form" class="checkout-form">
+        <div class="field">
+          <label for="cust-name">Full Name</label>
+          <input type="text" id="cust-name" placeholder="e.g. Rohan Sharma" required />
+        </div>
+        <div class="field">
+          <label for="cust-phone">Mobile Number</label>
+          <input type="tel" id="cust-phone" maxlength="10" pattern="[0-9]{10}" placeholder="10-digit mobile number" required />
+        </div>
+        <div class="field">
+          <label for="cust-address">Street Address / Apartment</label>
+          <textarea id="cust-address" rows="2" placeholder="Flat no., building, street, landmark" required></textarea>
+        </div>
+        <div class="field">
+          <label for="cust-slot">Preferred Delivery Slot</label>
+          <select id="cust-slot">
+            <option value="Express (90 Mins Chilled)">Express (90 Mins Chilled)</option>
+            <option value="Today Evening (6:00 PM – 8:00 PM)">Today Evening (6:00 PM – 8:00 PM)</option>
+            <option value="Tomorrow Morning (7:00 AM – 9:00 AM)">Tomorrow Morning (7:00 AM – 9:00 AM)</option>
+          </select>
+        </div>
+        <div class="field">
+          <span class="field-label">Payment Method</span>
+          <div class="payment-options">
+            <label class="pay-opt"><input type="radio" name="payment" value="UPI" checked /> <span>UPI</span></label>
+            <label class="pay-opt"><input type="radio" name="payment" value="Cash on Delivery" /> <span>COD</span></label>
+            <label class="pay-opt"><input type="radio" name="payment" value="Card" /> <span>Card</span></label>
+          </div>
+        </div>
+        <div class="checkout-total-box" id="checkout-total-box"></div>
+        <button type="submit" class="btn btn-tangerine btn-block" id="place-order-btn">PLACE ORDER</button>
+      </form>
+    </div>
+
+    <!-- Step 3: Order Confirmation -->
+    <div class="drawer__body" id="confirmation-view" hidden></div>
+
+    <div class="drawer__footer" id="cart-drawer-footer"></div>
+  </aside>
+
+  <!-- Toast Notification (Static Bottom-Right, crisp black label) -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.protocol === "http:")) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>
