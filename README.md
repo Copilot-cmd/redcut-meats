@@ -6,7 +6,8 @@ A fast, flat-2D raw meat delivery storefront inspired by Licious — built with 
 
 ## Live Links
 
-- **Live Website (GitHub Pages):** [https://copilot-cmd.github.io/redcut-meats/](https://copilot-cmd.github.io/redcut-meats/)
+- **Official Showcase Website:** [https://copilot-cmd.github.io/redcut-website/](https://copilot-cmd.github.io/redcut-website/) ([Website Repo](https://github.com/Copilot-cmd/redcut-website))
+- **Live Storefront App (GitHub Pages):** [https://copilot-cmd.github.io/redcut-meats/](https://copilot-cmd.github.io/redcut-meats/)
 - **Android APK Download (Latest Release):** [Download RedCut-Fresh-Meat.apk](https://github.com/Copilot-cmd/redcut-meats/releases/latest/download/RedCut-Fresh-Meat.apk)
 - **GitHub Actions Builds:** [View Website & APK Pipelines](https://github.com/Copilot-cmd/redcut-meats/actions)
 
