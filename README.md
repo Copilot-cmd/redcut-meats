@@ -53,7 +53,7 @@ Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head
 - **Simple, Static Scrolling:** Native `scroll-behavior: auto` with zero parallax, scroll-triggered animations, carousels, or auto-scrolling marquees.
 - **Fully Functional Search Bar:** Live dropdown preview with thumbnails and quick `+ Add`, popular search chips (`Boneless Chicken`, `Roasted Goat Head`, `Khurawde`, `Curry Cut`, `Keema`, `Biryani Cut`), keyboard navigation, and smart bone-filter recovery.
 - **Complete Dynamic Shopping Flows:** Delivery pincode/city selector, quick-view product modal, wishlist/saved filter, slide-out cart drawer with free delivery above `₹499`, demo promo codes (`FRESH10`, `FIRST50`, `BONELESS`), checkout form, order confirmation ticket (`#RM-...`), and `localStorage` Order History.
-- **PWA + Native Android APK:** Includes `manifest.json`, offline `sw.js` service worker (`rasila-meat-v5`), and a zero-dependency Android WebView Gradle project in `android/` built automatically by GitHub Actions on every push.
+- **PWA + Native Android APK:** Includes `manifest.json`, offline `sw.js` service worker (`rasila-meat-v6`), and a zero-dependency Android WebView Gradle project in `android/` built automatically by GitHub Actions on every push.
 - **Canva Bulk-Create CSV:** `canva-catalog.csv` contains all 9 products ready for Canva template autofill.
 
 ---
