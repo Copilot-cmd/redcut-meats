@@ -1,8 +1,8 @@
-# Rasila Meat — Fresh Chicken, Roasted Goat Head & Khurawde/Paaya Website & Android App
+# Rasila Meat — Fresh Chicken, Roasted Goat Head & Paaya/Khurawde Website & Android App
 
 A fast, flat-2D raw meat delivery storefront inspired by Licious — built with a **tangerine-red & crisp white** theme, **solid black labels**, **static native scrolling**, a **fully functional live search bar**, and **With Bone vs. Boneless** options.
 
-Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head (Siri)**, **Goat Leg (Khurawde/Paaya)**, and **Chicken Value Combos**.
+Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head (Siri)**, **Goat Leg (Paaya/Khurawde)**, and **Chicken Value Combos**.
 
 ---
 
@@ -23,9 +23,9 @@ Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head
 | --- | --- |
 | ![Rasila Meat Hero and Filter Bar](docs/screenshots/hero-home.png) | ![Live Search Results](docs/screenshots/search-live.png) |
 
-| Chicken & Goat Head / Khurawde/Paaya | Chicken Value Combos |
+| Chicken & Goat Head / Paaya/Khurawde | Chicken Value Combos |
 | --- | --- |
-| ![Goat Head and Khurawde/Paaya Section](docs/screenshots/goat-head-paaya.png) | ![Chicken Value Combos](docs/screenshots/value-combos.png) |
+| ![Goat Head and Paaya/Khurawde Section](docs/screenshots/goat-head-paaya.png) | ![Chicken Value Combos](docs/screenshots/value-combos.png) |
 
 | Cart Drawer & Promo Codes | Saved Order History |
 | --- | --- |
@@ -38,9 +38,9 @@ Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head
 - **01 / Fresh Farm Chicken (5 cuts):**
   - *With Bone:* Chicken Curry Cut (`₹149 / 500g`), Chicken Biryani Cut (`₹159 / 500g`)
   - *Boneless:* Chicken Breast Fillet (`₹219 / 500g`), Chicken Thigh Tikka Cubes (`₹229 / 500g`), Chicken Keema (`₹209 / 500g`)
-- **02 / Goat Head & Khurawde/Paaya (2 specialty bone-in cuts):**
+- **02 / Goat Head & Paaya/Khurawde (2 specialty bone-in cuts):**
   - Roasted Goat Head (Siri) — `₹249 / 500g (Half)`, `₹469 / 1kg (Full)`
-  - Goat Leg (Khurawde/Paaya) — `₹259 / 4 Legs (~500g)`, `₹499 / 8 Legs (~1kg)`
+  - Goat Leg (Paaya/Khurawde) — `₹259 / 4 Legs (~500g)`, `₹499 / 8 Legs (~1kg)`
 - **03 / Chicken Value Combos (2 packs):**
   - Chicken Bone + Boneless Duo Pack (`₹349 / 1kg`)
   - Boneless Chicken Protein Pack (`₹429 / 1kg`)
@@ -51,9 +51,9 @@ Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head
 
 - **2D Tangerine-Red, White & Solid Black Design:** `#E03A1F` tangerine-red and `#FFFFFF` / `#FFF2EE` surfaces paired with `#0A0A0A` solid black labels for bone status, discounts, section kickers, and prices.
 - **Simple, Static Scrolling:** Native `scroll-behavior: auto` with zero parallax, scroll-triggered animations, carousels, or auto-scrolling marquees.
-- **Fully Functional Search Bar:** Live dropdown preview with thumbnails and quick `+ Add`, popular search chips (`Boneless Chicken`, `Roasted Goat Head`, `Khurawde/Paaya`, `Curry Cut`, `Keema`, `Biryani Cut`), keyboard navigation, and smart bone-filter recovery.
+- **Fully Functional Search Bar:** Live dropdown preview with thumbnails and quick `+ Add`, popular search chips (`Boneless Chicken`, `Roasted Goat Head`, `Paaya/Khurawde`, `Curry Cut`, `Keema`, `Biryani Cut`), keyboard navigation, and smart bone-filter recovery.
 - **Complete Dynamic Shopping Flows:** Delivery pincode/city selector, quick-view product modal, wishlist/saved filter, slide-out cart drawer with free delivery above `₹499`, demo promo codes (`FRESH10`, `FIRST50`, `BONELESS`), checkout form, order confirmation ticket (`#RM-...`), and `localStorage` Order History.
-- **PWA + Native Android APK:** Includes `manifest.json`, offline `sw.js` service worker (`rasila-meat-v7`), and a zero-dependency Android WebView Gradle project in `android/` built automatically by GitHub Actions on every push.
+- **PWA + Native Android APK:** Includes `manifest.json`, offline `sw.js` service worker (`rasila-meat-v8`), and a zero-dependency Android WebView Gradle project in `android/` built automatically by GitHub Actions on every push.
 - **Canva Bulk-Create CSV:** `canva-catalog.csv` contains all 9 products ready for Canva template autofill.
 
 ---

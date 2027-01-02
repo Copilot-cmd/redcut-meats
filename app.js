@@ -488,7 +488,7 @@
             <div class="empty-state">
               <span class="label-black">0 MATCHES</span>
               <h3 style="margin-top:10px;">No meat cuts found${hintQuery}</h3>
-              <p>Try searching for “chicken”, “roasted goat head”, “khurawde/paaya”, “keema”, “bone”, or “boneless”, or reset your active filters.</p>
+              <p>Try searching for “chicken”, “roasted goat head”, “paaya/khurawde”, “keema”, “bone”, or “boneless”, or reset your active filters.</p>
               <div class="empty-state__actions">
                 <button type="button" class="btn btn-tangerine" id="empty-reset-btn">Reset Filters &amp; Show All</button>
               </div>
@@ -558,7 +558,7 @@
         return `
           <tr>
             <td><strong>${escapeHTML(p.name)}</strong></td>
-            <td>${escapeHTML(cat ? cat.title.replace("Fresh Farm ", "").replace("Roasted Goat Head & Goat Leg (Khurawde/Paaya)", "Goat Head & Khurawde/Paaya") : p.category)}</td>
+            <td>${escapeHTML(cat ? cat.title.replace("Fresh Farm ", "").replace("Roasted Goat Head & Goat Leg (Paaya/Khurawde)", "Goat Head & Paaya/Khurawde") : p.category)}</td>
             <td><span class="label-black label-black--sm">${escapeHTML(boneShortLabel(p.boneType))}</span></td>
             <td>${escapeHTML(w.label)}</td>
             <td><span class="table-price-pill">${formatINR(w.price)}</span></td>
@@ -585,7 +585,7 @@
     state.dropdownActiveIdx = -1;
 
     if (!q) {
-      const popular = ["Boneless Chicken", "Curry Cut", "Roasted Goat Head", "Khurawde/Paaya", "Chicken Keema", "Biryani Cut", "With Bone", "Boneless"];
+      const popular = ["Boneless Chicken", "Curry Cut", "Roasted Goat Head", "Paaya/Khurawde", "Chicken Keema", "Biryani Cut", "With Bone", "Boneless"];
       el.searchDropdown.innerHTML = `
         <div class="search-dd__head">
           <span>Popular Searches</span>
@@ -603,7 +603,7 @@
       el.searchDropdown.innerHTML = `
         <div class="search-dd__empty">
           <strong>No cuts match “${escapeHTML(q)}”.</strong><br />
-          Try: chicken, roasted goat head, khurawde/paaya, boneless, bone, biryani, or keema.
+          Try: chicken, roasted goat head, paaya/khurawde, boneless, bone, biryani, or keema.
         </div>
       `;
       return;
@@ -699,7 +699,7 @@
         <div class="empty-state" style="margin-top:20px;">
           <span class="label-black">EMPTY BASKET</span>
           <h3 style="margin-top:10px;">Your meat basket is empty</h3>
-          <p>Browse our fresh chicken, roasted goat head, and khurawde/paaya cuts — pick With Bone or Boneless.</p>
+          <p>Browse our fresh chicken, roasted goat head, and paaya/khurawde cuts — pick With Bone or Boneless.</p>
           <button type="button" class="btn btn-tangerine btn-sm" id="empty-cart-shop-btn">Start Shopping</button>
         </div>
       `;
