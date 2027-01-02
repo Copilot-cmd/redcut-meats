@@ -25,7 +25,7 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        // Match RedCut tangerine-red header theme on status bar
+        // Match Rasila Meat tangerine-red header theme on status bar
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
             getWindow().setStatusBarColor(Color.parseColor("#E03A1F"));
             getWindow().setNavigationBarColor(Color.parseColor("#0A0A0A"));

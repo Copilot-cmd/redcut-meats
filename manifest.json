@@ -1,7 +1,7 @@
 {
-  "name": "RedCut — Fresh Raw Meat",
-  "short_name": "RedCut",
-  "description": "Order fresh chilled chicken (bone-in & boneless), flame-roasted goat head (mundi), and goat leg (paaya) at fair, clearly labeled prices.",
+  "name": "Rasila Meat — Fresh Chicken, Roasted Goat Head & Paaya",
+  "short_name": "Rasila Meat",
+  "description": "Order fresh chilled chicken (bone-in & boneless), flame-roasted goat head (mundi), and goat leg (paaya) from Rasila Meat at fair, clearly labeled prices.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

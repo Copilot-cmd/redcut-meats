@@ -1,5 +1,5 @@
-/* RedCut Offline-Ready Service Worker (relative paths for GitHub Pages subpath) */
-const CACHE_NAME = "redcut-v2";
+/* Rasila Meat Offline-Ready Service Worker (relative paths for GitHub Pages subpath) */
+const CACHE_NAME = "rasila-meat-v3";
 const CORE_ASSETS = [
   "./",
   "./index.html",

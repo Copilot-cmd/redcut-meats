@@ -1,5 +1,5 @@
 /* ==========================================================================
-   RedCut Product Catalog, Delivery Zones & Promo Codes
+   Rasila Meat Product Catalog, Delivery Zones & Promo Codes
    Categories: Fresh Chicken, Roasted Goat Head & Goat Leg (Paaya), Combos.
    Prices are realistic, fair everyday Indian retail rates (in INR ₹).
    ========================================================================== */

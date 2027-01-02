@@ -49,28 +49,28 @@ jobs:
         run: gradle assembleDebug --no-daemon --stacktrace
 
       - name: Prepare APK filename
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk RedCut-Fresh-Meat.apk
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk Rasila-Meat.apk
 
       - name: Upload APK build artifact
         uses: actions/upload-artifact@v4
         with:
-          name: RedCut-Fresh-Meat-APK
-          path: RedCut-Fresh-Meat.apk
+          name: Rasila-Meat-APK
+          path: Rasila-Meat.apk
           retention-days: 90
 
       - name: Publish / update latest GitHub Release with APK
         uses: softprops/action-gh-release@v2
         with:
           tag_name: latest
-          name: "RedCut Fresh Meat — Latest Android APK"
+          name: "Rasila Meat — Latest Android APK"
           body: |
-            Automated Android APK build of **RedCut — Fresh Chicken, Roasted Goat Head & Paaya**.
+            Automated Android APK build of **Rasila Meat — Fresh Chicken, Roasted Goat Head & Paaya**.
 
             **How to install on Android:**
-            1. Download `RedCut-Fresh-Meat.apk` below.
+            1. Download `Rasila-Meat.apk` below.
             2. Open the downloaded file on your phone.
             3. Allow **"Install unknown apps"** if prompted, then tap **Install**.
 
             *(Debug-signed APK ready for direct mobile installation; works offline with bundled catalog images and localStorage cart/orders.)*
-          files: RedCut-Fresh-Meat.apk
+          files: Rasila-Meat.apk
           make_latest: "true"

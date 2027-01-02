@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "RedCut"
+rootProject.name = "Rasila Meat"
 include(":app")

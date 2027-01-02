@@ -1,4 +1,4 @@
-# RedCut — Fresh Chicken, Roasted Goat Head & Paaya Website & Android App
+# Rasila Meat — Fresh Chicken, Roasted Goat Head & Paaya Website & Android App
 
 A fast, flat-2D raw meat delivery storefront inspired by Licious — built with a **tangerine-red & crisp white** theme, **solid black labels**, **static native scrolling**, a **fully functional live search bar**, and **With Bone vs. Boneless** options.
 
@@ -10,10 +10,10 @@ Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head
 
 - **Official Showcase Website:** [https://copilot-cmd.github.io/redcut-website/](https://copilot-cmd.github.io/redcut-website/) ([Website Repo](https://github.com/Copilot-cmd/redcut-website))
 - **Live Storefront App (GitHub Pages):** [https://copilot-cmd.github.io/redcut-meats/](https://copilot-cmd.github.io/redcut-meats/)
-- **Android APK Download (Latest Release):** [Download RedCut-Fresh-Meat.apk](https://github.com/Copilot-cmd/redcut-meats/releases/latest/download/RedCut-Fresh-Meat.apk)
+- **Android APK Download (Latest Release):** [Download Rasila-Meat.apk](https://github.com/Copilot-cmd/redcut-meats/releases/latest/download/Rasila-Meat.apk)
 - **GitHub Actions Builds:** [View Website & APK Pipelines](https://github.com/Copilot-cmd/redcut-meats/actions)
 
-> **Installing the Android APK:** Download `RedCut-Fresh-Meat.apk` on your Android phone, open it, allow **Install unknown apps** if prompted, and tap **Install**. The app bundles all catalog files and images offline and stores your cart, saved cuts, location, and order history locally.
+> **Installing the Android APK:** Download `Rasila-Meat.apk` on your Android phone, open it, allow **Install unknown apps** if prompted, and tap **Install**. The app bundles all catalog files and images offline and stores your cart, saved cuts, location, and order history locally.
 
 ---
 
@@ -21,7 +21,7 @@ Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head
 
 | Hero & Master Filter Bar | Live Search Dropdown |
 | --- | --- |
-| ![RedCut Hero and Filter Bar](docs/screenshots/hero-home.png) | ![Live Search Results](docs/screenshots/search-live.png) |
+| ![Rasila Meat Hero and Filter Bar](docs/screenshots/hero-home.png) | ![Live Search Results](docs/screenshots/search-live.png) |
 
 | Chicken & Goat Head / Paaya | Chicken Value Combos |
 | --- | --- |
@@ -52,8 +52,8 @@ Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head
 - **2D Tangerine-Red, White & Solid Black Design:** `#E03A1F` tangerine-red and `#FFFFFF` / `#FFF2EE` surfaces paired with `#0A0A0A` solid black labels for bone status, discounts, section kickers, and prices.
 - **Simple, Static Scrolling:** Native `scroll-behavior: auto` with zero parallax, scroll-triggered animations, carousels, or auto-scrolling marquees.
 - **Fully Functional Search Bar:** Live dropdown preview with thumbnails and quick `+ Add`, popular search chips (`Boneless Chicken`, `Roasted Goat Head`, `Paaya`, `Curry Cut`, `Keema`, `Biryani Cut`), keyboard navigation, and smart bone-filter recovery.
-- **Complete Dynamic Shopping Flows:** Delivery pincode/city selector, quick-view product modal, wishlist/saved filter, slide-out cart drawer with free delivery above `₹499`, demo promo codes (`FRESH10`, `FIRST50`, `BONELESS`), checkout form, order confirmation ticket (`#RC-...`), and `localStorage` Order History.
-- **PWA + Native Android APK:** Includes `manifest.json`, offline `sw.js` service worker (`redcut-v2`), and a zero-dependency Android WebView Gradle project in `android/` built automatically by GitHub Actions on every push.
+- **Complete Dynamic Shopping Flows:** Delivery pincode/city selector, quick-view product modal, wishlist/saved filter, slide-out cart drawer with free delivery above `₹499`, demo promo codes (`FRESH10`, `FIRST50`, `BONELESS`), checkout form, order confirmation ticket (`#RM-...`), and `localStorage` Order History.
+- **PWA + Native Android APK:** Includes `manifest.json`, offline `sw.js` service worker (`rasila-meat-v3`), and a zero-dependency Android WebView Gradle project in `android/` built automatically by GitHub Actions on every push.
 - **Canva Bulk-Create CSV:** `canva-catalog.csv` contains all 9 products ready for Canva template autofill.
 
 ---

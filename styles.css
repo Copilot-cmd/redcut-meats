@@ -314,10 +314,11 @@ code {
 
 .brand-name {
   font-family: var(--font-display);
-  font-size: 21px;
+  font-size: 20px;
   font-weight: 700;
   letter-spacing: -0.03em;
   color: var(--black);
+  white-space: nowrap;
 }
 
 .brand-tag {

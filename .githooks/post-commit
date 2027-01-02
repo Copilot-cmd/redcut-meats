@@ -2,6 +2,6 @@
 # Automatically push local commits to GitHub (origin main).
 branch=$(git rev-parse --abbrev-ref HEAD)
 if [ "$branch" = "main" ]; then
-  echo "[RedCut] Auto-pushing commit to origin/main..."
+  echo "[Rasila Meat] Auto-pushing commit to origin/main..."
   git push origin main
 fi

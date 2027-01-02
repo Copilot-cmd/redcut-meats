@@ -1,5 +1,5 @@
 /* ==========================================================================
-   RedCut Dynamic Storefront Engine
+   Rasila Meat Dynamic Storefront Engine
    Pure Vanilla JS + localStorage persistence. Static, zero scroll-jacking.
    ========================================================================== */
 
@@ -1353,7 +1353,7 @@
       const slot = document.getElementById("cust-slot").value;
       const payment = el.checkoutForm.querySelector('input[name="payment"]:checked').value;
 
-      const orderId = "#RC-" + String(Date.now()).slice(-6);
+      const orderId = "#RM-" + String(Date.now()).slice(-6);
       const orderRecord = {
         orderId,
         date: new Date().toLocaleString("en-IN", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }),

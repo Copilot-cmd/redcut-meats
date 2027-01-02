@@ -1,4 +1,4 @@
-﻿# RedCut Live Auto-Push Watcher (Windows PowerShell)
+﻿# Rasila Meat Live Auto-Push Watcher (Windows PowerShell)
 # Watches this folder for any file edits and automatically commits + pushes to GitHub.
 # Usage:  powershell -ExecutionPolicy Bypass -File .\auto-push.ps1
 # Press Ctrl+C to stop watching.
@@ -13,13 +13,13 @@ $Root = $PSScriptRoot
 Set-Location $Root
 
 if (-not (Get-Command git -ErrorAction SilentlyContinue)) {
-  Write-Host "[RedCut Auto-Push] Git is not installed yet." -ForegroundColor Yellow
+  Write-Host "[Rasila Meat Auto-Push] Git is not installed yet." -ForegroundColor Yellow
   Write-Host "Install Git first:  winget install Git.Git" -ForegroundColor Cyan
   exit 1
 }
 
 if (-not (Test-Path ".git")) {
-  Write-Host "[RedCut Auto-Push] Not a git checkout yet. Run .\setup-auto-push.ps1 first." -ForegroundColor Yellow
+  Write-Host "[Rasila Meat Auto-Push] Not a git checkout yet. Run .\setup-auto-push.ps1 first." -ForegroundColor Yellow
   exit 1
 }
 
@@ -47,7 +47,7 @@ $subs = @(
   Register-ObjectEvent $watcher Renamed -Action $handler
 )
 
-Write-Host "[RedCut Auto-Push] Watching $Root -> origin/$Branch (Ctrl+C to stop)" -ForegroundColor Green
+Write-Host "[Rasila Meat Auto-Push] Watching $Root -> origin/$Branch (Ctrl+C to stop)" -ForegroundColor Green
 
 try {
   while ($true) {
@@ -68,5 +68,5 @@ try {
 } finally {
   $subs | ForEach-Object { Unregister-Event -SourceIdentifier $_.Name -ErrorAction SilentlyContinue }
   $watcher.Dispose()
-  Write-Host "`n[RedCut Auto-Push] Stopped." -ForegroundColor Yellow
+  Write-Host "`n[Rasila Meat Auto-Push] Stopped." -ForegroundColor Yellow
 }
