@@ -16,7 +16,7 @@ window.REDCUT_DATA = {
       id: "specials",
       kicker: "02 / GOAT HEAD & PAAYA",
       title: "Roasted Goat Head & Goat Leg (Paaya)",
-      subtitle: "Flame-roasted goat head (mundi) and cleanly scraped goat legs (paaya), freshly chopped for rich soups and curries."
+      subtitle: "Flame-roasted goat head (siri) and cleanly scraped goat legs (paaya), freshly chopped for rich soups and curries."
     },
     {
       id: "combos",
@@ -184,22 +184,22 @@ window.REDCUT_DATA = {
     // ==================== GOAT HEAD & PAAYA (2 SPECIALTY BONE-IN CUTS) ====================
     {
       id: "goat-head-roasted",
-      name: "Roasted Goat Head (Mundi)",
+      name: "Roasted Goat Head (Siri)",
       category: "specials",
       boneType: "bone-in",
       cutStyle: "Roasted Cut",
       badge: "FLAME ROASTED",
       image: "./assets/roasted-goat-head.jpg",
-      description: "Flame-singed and thoroughly cleaned goat head, chopped neatly into curry-ready bone-in pieces with smoky aroma.",
+      description: "Flame-singed and thoroughly cleaned goat head (siri), chopped neatly into curry-ready bone-in pieces with smoky aroma.",
       piecesInfo: "Half (~500g) or Full (~1kg) · Cleaned & chopped",
       proteinPer100g: 19,
       caloriesPer100g: 185,
       cookTime: "40–50 mins",
-      bestFor: "Head curry (mundi masala), pepper fry, spicy broth, Sunday special",
+      bestFor: "Siri curry, siri masala, pepper fry, siri paaya broth",
       defaultWeight: 500,
       pairId: "goat-leg-paaya",
       pairLabel: "Goat Leg (Paaya)",
-      tags: ["roasted", "goat", "head", "goat head", "mundi", "bheja", "singed", "smoked", "bone", "bone-in", "with bone", "curry", "masala", "soup"],
+      tags: ["roasted", "goat", "head", "goat head", "siri", "siri paaya", "bheja", "singed", "smoked", "bone", "bone-in", "with bone", "curry", "masala", "soup"],
       weights: [
         { grams: 500, label: "500g (Half)", price: 249, mrp: 299 },
         { grams: 1000, label: "1kg (Full)", price: 469, mrp: 549 }
@@ -222,7 +222,7 @@ window.REDCUT_DATA = {
       defaultWeight: 500,
       pairId: "goat-head-roasted",
       pairLabel: "Roasted Goat Head",
-      tags: ["paaya", "paya", "goat", "leg", "goat leg", "trotters", "hooves", "soup", "broth", "nihari", "bone", "bone-in", "with bone", "marrow"],
+      tags: ["paaya", "paya", "siri paaya", "goat", "leg", "goat leg", "trotters", "hooves", "soup", "broth", "nihari", "bone", "bone-in", "with bone", "marrow"],
       weights: [
         { grams: 500, label: "4 Legs (~500g)", price: 259, mrp: 309 },
         { grams: 1000, label: "8 Legs (~1kg)", price: 499, mrp: 599 }

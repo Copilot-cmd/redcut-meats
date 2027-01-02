@@ -2,7 +2,7 @@
 
 A fast, flat-2D raw meat delivery storefront inspired by Licious — built with a **tangerine-red & crisp white** theme, **solid black labels**, **static native scrolling**, a **fully functional live search bar**, and **With Bone vs. Boneless** options.
 
-Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head (Mundi)**, **Goat Leg (Paaya)**, and **Chicken Value Combos**.
+Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head (Siri)**, **Goat Leg (Paaya)**, and **Chicken Value Combos**.
 
 ---
 
@@ -39,7 +39,7 @@ Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head
   - *With Bone:* Chicken Curry Cut (`₹149 / 500g`), Chicken Biryani Cut (`₹159 / 500g`)
   - *Boneless:* Chicken Breast Fillet (`₹219 / 500g`), Chicken Thigh Tikka Cubes (`₹229 / 500g`), Chicken Keema (`₹209 / 500g`)
 - **02 / Goat Head & Paaya (2 specialty bone-in cuts):**
-  - Roasted Goat Head (Mundi) — `₹249 / 500g (Half)`, `₹469 / 1kg (Full)`
+  - Roasted Goat Head (Siri) — `₹249 / 500g (Half)`, `₹469 / 1kg (Full)`
   - Goat Leg (Paaya) — `₹259 / 4 Legs (~500g)`, `₹499 / 8 Legs (~1kg)`
 - **03 / Chicken Value Combos (2 packs):**
   - Chicken Bone + Boneless Duo Pack (`₹349 / 1kg`)
@@ -53,7 +53,7 @@ Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head
 - **Simple, Static Scrolling:** Native `scroll-behavior: auto` with zero parallax, scroll-triggered animations, carousels, or auto-scrolling marquees.
 - **Fully Functional Search Bar:** Live dropdown preview with thumbnails and quick `+ Add`, popular search chips (`Boneless Chicken`, `Roasted Goat Head`, `Paaya`, `Curry Cut`, `Keema`, `Biryani Cut`), keyboard navigation, and smart bone-filter recovery.
 - **Complete Dynamic Shopping Flows:** Delivery pincode/city selector, quick-view product modal, wishlist/saved filter, slide-out cart drawer with free delivery above `₹499`, demo promo codes (`FRESH10`, `FIRST50`, `BONELESS`), checkout form, order confirmation ticket (`#RM-...`), and `localStorage` Order History.
-- **PWA + Native Android APK:** Includes `manifest.json`, offline `sw.js` service worker (`rasila-meat-v3`), and a zero-dependency Android WebView Gradle project in `android/` built automatically by GitHub Actions on every push.
+- **PWA + Native Android APK:** Includes `manifest.json`, offline `sw.js` service worker (`rasila-meat-v4`), and a zero-dependency Android WebView Gradle project in `android/` built automatically by GitHub Actions on every push.
 - **Canva Bulk-Create CSV:** `canva-catalog.csv` contains all 9 products ready for Canva template autofill.
 
 ---
