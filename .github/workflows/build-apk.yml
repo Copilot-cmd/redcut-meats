@@ -64,7 +64,7 @@ jobs:
           tag_name: latest
           name: "Rasila Meat — Latest Android APK"
           body: |
-            Automated Android APK build of **Rasila Meat — Fresh Chicken, Roasted Goat Head & Khurawde**.
+            Automated Android APK build of **Rasila Meat — Fresh Chicken, Roasted Goat Head & Khurawde/Paaya**.
 
             **How to install on Android:**
             1. Download `Rasila-Meat.apk` below.

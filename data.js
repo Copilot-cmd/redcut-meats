@@ -1,6 +1,6 @@
 /* ==========================================================================
    Rasila Meat Product Catalog, Delivery Zones & Promo Codes
-   Categories: Fresh Chicken, Roasted Goat Head & Goat Leg (Khurawde), Combos.
+   Categories: Fresh Chicken, Roasted Goat Head & Goat Leg (Khurawde/Paaya), Combos.
    Prices are realistic, fair everyday Indian retail rates (in INR ₹).
    ========================================================================== */
 
@@ -14,9 +14,9 @@ window.REDCUT_DATA = {
     },
     {
       id: "specials",
-      kicker: "02 / GOAT HEAD & KHURAWDE",
-      title: "Roasted Goat Head & Goat Leg (Khurawde)",
-      subtitle: "Flame-roasted goat head (siri) and cleanly scraped goat legs (khurawde), freshly chopped for rich soups and curries."
+      kicker: "02 / GOAT HEAD & KHURAWDE/PAAYA",
+      title: "Roasted Goat Head & Goat Leg (Khurawde/Paaya)",
+      subtitle: "Flame-roasted goat head (siri) and cleanly scraped goat legs (khurawde/paaya), freshly chopped for rich soups and curries."
     },
     {
       id: "combos",
@@ -181,7 +181,7 @@ window.REDCUT_DATA = {
       ]
     },
 
-    // ==================== GOAT HEAD & KHURAWDE (2 SPECIALTY BONE-IN CUTS) ====================
+    // ==================== GOAT HEAD & KHURAWDE/PAAYA (2 SPECIALTY BONE-IN CUTS) ====================
     {
       id: "goat-head-roasted",
       name: "Roasted Goat Head (Siri)",
@@ -195,11 +195,11 @@ window.REDCUT_DATA = {
       proteinPer100g: 19,
       caloriesPer100g: 185,
       cookTime: "40–50 mins",
-      bestFor: "Siri curry, siri masala, pepper fry, siri khurawde broth",
+      bestFor: "Siri curry, siri masala, pepper fry, siri khurawde/paaya broth",
       defaultWeight: 500,
       pairId: "goat-leg-paaya",
-      pairLabel: "Goat Leg (Khurawde)",
-      tags: ["roasted", "goat", "head", "goat head", "siri", "siri khurawde", "bheja", "singed", "smoked", "bone", "bone-in", "with bone", "curry", "masala", "soup"],
+      pairLabel: "Goat Leg (Khurawde/Paaya)",
+      tags: ["roasted", "goat", "head", "goat head", "siri", "siri khurawde", "siri paaya", "bheja", "singed", "smoked", "bone", "bone-in", "with bone", "curry", "masala", "soup"],
       weights: [
         { grams: 500, label: "500g (Half)", price: 249, mrp: 299 },
         { grams: 1000, label: "1kg (Full)", price: 469, mrp: 549 }
@@ -207,22 +207,22 @@ window.REDCUT_DATA = {
     },
     {
       id: "goat-leg-paaya",
-      name: "Goat Leg (Khurawde)",
+      name: "Goat Leg (Khurawde/Paaya)",
       category: "specials",
       boneType: "bone-in",
-      cutStyle: "Khurawde Trotters",
+      cutStyle: "Khurawde/Paaya Trotters",
       badge: "SLOW-COOK CUT",
       image: "./assets/goat-paaya-legs.jpg",
-      description: "Freshly flame-singed, scraped, and trimmed goat legs (khurawde) — rich in natural collagen & marrow for hearty soups.",
+      description: "Freshly flame-singed, scraped, and trimmed goat legs (khurawde/paaya) — rich in natural collagen & marrow for hearty soups.",
       piecesInfo: "Set of 4 legs (~500g) · Cleaned & cut",
       proteinPer100g: 16,
       caloriesPer100g: 145,
       cookTime: "55–70 mins",
-      bestFor: "Khurawde soup, Hyderabadi nahari, Kashmiri soup, bone broth",
+      bestFor: "Khurawde/Paaya soup, Hyderabadi nahari, Kashmiri soup, bone broth",
       defaultWeight: 500,
       pairId: "goat-head-roasted",
       pairLabel: "Roasted Goat Head",
-      tags: ["khurawde", "siri khurawde", "goat", "leg", "goat leg", "trotters", "hooves", "soup", "broth", "nihari", "bone", "bone-in", "with bone", "marrow"],
+      tags: ["khurawde", "paaya", "paya", "khurawde/paaya", "siri khurawde", "siri paaya", "goat", "leg", "goat leg", "trotters", "hooves", "soup", "broth", "nihari", "bone", "bone-in", "with bone", "marrow"],
       weights: [
         { grams: 500, label: "4 Legs (~500g)", price: 259, mrp: 309 },
         { grams: 1000, label: "8 Legs (~1kg)", price: 499, mrp: 599 }
