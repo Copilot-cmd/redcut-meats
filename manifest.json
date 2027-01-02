@@ -1,7 +1,7 @@
 {
-  "name": "Rasila Meat — Fresh Chicken, Roasted Goat Head & Paaya",
+  "name": "Rasila Meat — Fresh Chicken, Roasted Goat Head & Khurawde",
   "short_name": "Rasila Meat",
-  "description": "Order fresh chilled chicken (bone-in & boneless), flame-roasted goat head (siri), and goat leg (paaya) from Rasila Meat at fair, clearly labeled prices.",
+  "description": "Order fresh chilled chicken (bone-in & boneless), flame-roasted goat head (siri), and goat leg (khurawde) from Rasila Meat at fair, clearly labeled prices.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

@@ -1,5 +1,5 @@
 /* Rasila Meat Offline-Ready Service Worker (relative paths for GitHub Pages subpath) */
-const CACHE_NAME = "rasila-meat-v4";
+const CACHE_NAME = "rasila-meat-v5";
 const CORE_ASSETS = [
   "./",
   "./index.html",
