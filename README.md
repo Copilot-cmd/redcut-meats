@@ -1,6 +1,8 @@
-# RedCut — Fresh Raw Meat Website & Android App
+# RedCut — Fresh Chicken, Roasted Goat Head & Paaya Website & Android App
 
-A fast, flat-2D raw meat delivery storefront inspired by Licious — built with a **tangerine-red & crisp white** theme, **solid black labels**, **static native scrolling**, a **fully functional live search bar**, and **With Bone vs. Boneless** options inside every meat category.
+A fast, flat-2D raw meat delivery storefront inspired by Licious — built with a **tangerine-red & crisp white** theme, **solid black labels**, **static native scrolling**, a **fully functional live search bar**, and **With Bone vs. Boneless** options.
+
+Now featuring **Fresh Farm Chicken (With Bone & Boneless)**, **Roasted Goat Head (Mundi)**, **Goat Leg (Paaya)**, and **Chicken Value Combos**.
 
 ---
 
@@ -19,19 +21,29 @@ A fast, flat-2D raw meat delivery storefront inspired by Licious — built with 
 
 | Hero & Master Filter Bar | Live Search Dropdown |
 | --- | --- |
-| ![RedCut Hero and Filter Bar](docs/screenshots/hero-home.png) | ![Live Search Results for Rohu](docs/screenshots/search-live.png) |
+| ![RedCut Hero and Filter Bar](docs/screenshots/hero-home.png) | ![Live Search Results](docs/screenshots/search-live.png) |
 
-| Fish & Seafood (3×2 Balanced Grid) | Tender Goat Mutton (With Bone & Boneless) |
+| Chicken & Goat Head / Paaya | Chicken Value Combos |
 | --- | --- |
-| ![Fish and Seafood Section](docs/screenshots/fish-seafood.png) | ![Mutton Cuts Section](docs/screenshots/mutton-cuts.png) |
+| ![Goat Head and Paaya Section](docs/screenshots/goat-head-paaya.png) | ![Chicken Value Combos](docs/screenshots/value-combos.png) |
 
-| Family Value Combos | Cart Drawer & Promo Codes |
+| Cart Drawer & Promo Codes | Saved Order History |
 | --- | --- |
-| ![Family Value Combos](docs/screenshots/value-combos.png) | ![Cart Drawer with FRESH10 Promo](docs/screenshots/cart-drawer.png) |
+| ![Cart Drawer with FRESH10 Promo](docs/screenshots/cart-drawer.png) | ![My Orders History Modal](docs/screenshots/orders-history.png) |
 
-| Saved Order History |
-| --- |
-| ![My Orders History Modal](docs/screenshots/orders-history.png) |
+---
+
+## Current Catalog (9 Cuts)
+
+- **01 / Fresh Farm Chicken (5 cuts):**
+  - *With Bone:* Chicken Curry Cut (`₹149 / 500g`), Chicken Biryani Cut (`₹159 / 500g`)
+  - *Boneless:* Chicken Breast Fillet (`₹219 / 500g`), Chicken Thigh Tikka Cubes (`₹229 / 500g`), Chicken Keema (`₹209 / 500g`)
+- **02 / Goat Head & Paaya (2 specialty bone-in cuts):**
+  - Roasted Goat Head (Mundi) — `₹249 / 500g (Half)`, `₹469 / 1kg (Full)`
+  - Goat Leg (Paaya) — `₹259 / 4 Legs (~500g)`, `₹499 / 8 Legs (~1kg)`
+- **03 / Chicken Value Combos (2 packs):**
+  - Chicken Bone + Boneless Duo Pack (`₹349 / 1kg`)
+  - Boneless Chicken Protein Pack (`₹429 / 1kg`)
 
 ---
 
@@ -39,74 +51,17 @@ A fast, flat-2D raw meat delivery storefront inspired by Licious — built with 
 
 - **2D Tangerine-Red, White & Solid Black Design:** `#E03A1F` tangerine-red and `#FFFFFF` / `#FFF2EE` surfaces paired with `#0A0A0A` solid black labels for bone status, discounts, section kickers, and prices.
 - **Simple, Static Scrolling:** Native `scroll-behavior: auto` with zero parallax, scroll-triggered animations, carousels, or auto-scrolling marquees.
-- **Fully Functional Search Bar:** Live dropdown preview with thumbnails and quick `+ Add`, popular search chips, keyboard navigation (`↑`/`↓`/`Enter`/`Escape`), live catalog filtering across meat type/cuts/dishes, and a smart notice when matches exist under the opposite bone filter.
-- **Bone vs. Boneless Everywhere:** Global cut-type toggle (`All` / `With Bone` / `Boneless`), independent inline toggles inside **Chicken**, **Fish & Seafood**, **Mutton**, and **Value Combos**, paired-cut switch links on product cards, and a side-by-side Buyer's Guide.
-- **Reasonable, Clearly Labeled Prices (`₹`):**
-  - Weight selectors (`250g` / `500g` / `1kg`) update price labels and per-kg rates live.
-  - Full **Today's Fair Market Price List** table with inline `+ Add` buttons.
-  - **17 Curated Cuts:** Chicken (`₹149–₹229 / 500g`), Fish & Seafood (`₹199–₹449 / 500g`, Tiger Prawns `₹329 / 250g`), Mutton (`₹229–₹479 / 500g`), Value Combos (`₹439`–`₹549`).
-- **Complete Dynamic Shopping Flows:** Delivery pincode/city selector, quick-view product modal, wishlist/saved filter, slide-out cart drawer with free delivery above `₹499`, checkout form, order confirmation ticket (`#RC-...`), and `localStorage` Order History.
-- **Demo Promo Codes:** `FRESH10` (10% off), `FIRST50` (₹50 off ₹299+), `BONELESS` (₹40 off with boneless cuts).
-- **PWA + Native Android APK:** Includes `manifest.json`, offline `sw.js` service worker, and a zero-dependency Android WebView Gradle project in `android/` built automatically by GitHub Actions on every push.
-- **Canva Bulk-Create CSV:** `canva-catalog.csv` contains all 17 products ready for Canva template autofill.
-
----
-
-## Project Structure
-
-```text
-redcut-meats/
-├── index.html                  # Storefront layout & PWA registration
-├── styles.css                  # 2D tangerine-red, white & solid black design system
-├── data.js                     # 17 meat cuts, prices, cities & promo codes
-├── app.js                      # Search, bone/boneless toggles, cart, checkout & orders
-├── manifest.json               # Progressive Web App manifest
-├── sw.js                       # Offline-ready service worker
-├── canva-catalog.csv           # Product CSV for Canva bulk creation
-├── assets/                     # Studio food photos, boneless mutton SVGs & app icons
-├── docs/screenshots/           # App screenshots shown above
-├── android/                    # Pure-Android WebView wrapper project (builds APK)
-├── .github/workflows/
-│   ├── deploy-pages.yml        # Auto-deploys website to GitHub Pages on push
-│   └── build-apk.yml           # Auto-builds & releases Android APK on push
-├── .githooks/post-commit       # Auto-pushes to origin/main after every commit
-├── setup-auto-push.ps1         # One-time setup for git post-commit auto-push
-└── auto-push.ps1               # Live Windows folder watcher (auto-commit & push)
-```
-
----
-
-## Running Locally
-
-Open `index.html` directly in any browser — no build step required. For PWA/Service Worker support locally:
-
-```powershell
-# Using Python or VS Code Live Server
-python -m http.server 8000
-```
+- **Fully Functional Search Bar:** Live dropdown preview with thumbnails and quick `+ Add`, popular search chips (`Boneless Chicken`, `Roasted Goat Head`, `Paaya`, `Curry Cut`, `Keema`, `Biryani Cut`), keyboard navigation, and smart bone-filter recovery.
+- **Complete Dynamic Shopping Flows:** Delivery pincode/city selector, quick-view product modal, wishlist/saved filter, slide-out cart drawer with free delivery above `₹499`, demo promo codes (`FRESH10`, `FIRST50`, `BONELESS`), checkout form, order confirmation ticket (`#RC-...`), and `localStorage` Order History.
+- **PWA + Native Android APK:** Includes `manifest.json`, offline `sw.js` service worker (`redcut-v2`), and a zero-dependency Android WebView Gradle project in `android/` built automatically by GitHub Actions on every push.
+- **Canva Bulk-Create CSV:** `canva-catalog.csv` contains all 9 products ready for Canva template autofill.
 
 ---
 
 ## Automatic Push to GitHub
 
-Whenever you want local changes to automatically push to this repository:
+1. Install Git (if not installed yet): `winget install Git.Git`
+2. Enable auto-push on every commit: `powershell -ExecutionPolicy Bypass -File .\setup-auto-push.ps1`
+3. Or watch files live and auto-commit + push on save: `powershell -ExecutionPolicy Bypass -File .\auto-push.ps1`
 
-1. **Install Git** (if not installed yet):
-   ```powershell
-   winget install Git.Git
-   ```
-2. **Enable auto-push on every commit (one-time):**
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File .\setup-auto-push.ps1
-   ```
-3. **Or run the live auto-commit & push watcher while editing:**
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File .\auto-push.ps1
-   ```
-   Every time you save a change (debounced by 5 seconds), it stages, commits, and pushes to `origin/main` — which automatically triggers **both** the GitHub Pages website redeploy **and** a fresh Android APK Release!
-
----
-
-## Notes on APK Signing
-
-The automated GitHub Actions workflow builds a debug-signed APK (`RedCut-Fresh-Meat.apk`) so you can install it directly on Android devices immediately without storing private signing keys in the repo. For Google Play Store distribution, configure a release keystore in GitHub Secrets and sign the `release` build type in `android/app/build.gradle`.
+Every push to `main` automatically redeploys **GitHub Pages** and rebuilds the **`latest` Android APK Release**.

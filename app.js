@@ -87,8 +87,7 @@
     globalBone: "all", // 'all' | 'bone-in' | 'boneless'
     sectionBone: {
       chicken: "all",
-      fish: "all",
-      mutton: "all",
+      specials: "all",
       combos: "all"
     },
     sheetBone: "all",
@@ -97,8 +96,8 @@
     maxPrice: null,
     savedOnly: false,
     selectedWeights: {}, // productId -> grams
-    cart: loadJSON(STORAGE_KEYS.cart, []), // [{ id, grams, qty }]
-    saved: loadJSON(STORAGE_KEYS.saved, []), // [productId]
+    cart: loadJSON(STORAGE_KEYS.cart, []).filter((c) => productById.has(c.id)),
+    saved: loadJSON(STORAGE_KEYS.saved, []).filter((id) => productById.has(id)),
     orders: loadJSON(STORAGE_KEYS.orders, []), // [{ orderId, date, items, totals, customer, slot, payment }]
     location: loadJSON(STORAGE_KEYS.location, cities[0]),
     promoCode: loadJSON(STORAGE_KEYS.promo, null),
@@ -489,7 +488,7 @@
             <div class="empty-state">
               <span class="label-black">0 MATCHES</span>
               <h3 style="margin-top:10px;">No meat cuts found${hintQuery}</h3>
-              <p>Try searching for “chicken”, “rohu”, “prawns”, “mutton”, “bone”, or “boneless”, or reset your active filters.</p>
+              <p>Try searching for “chicken”, “roasted goat head”, “paaya”, “keema”, “bone”, or “boneless”, or reset your active filters.</p>
               <div class="empty-state__actions">
                 <button type="button" class="btn btn-tangerine" id="empty-reset-btn">Reset Filters &amp; Show All</button>
               </div>
@@ -559,7 +558,7 @@
         return `
           <tr>
             <td><strong>${escapeHTML(p.name)}</strong></td>
-            <td>${escapeHTML(cat ? cat.title.replace("Fresh Farm ", "").replace("Daily-Catch ", "").replace("Tender Goat ", "") : p.category)}</td>
+            <td>${escapeHTML(cat ? cat.title.replace("Fresh Farm ", "").replace("Roasted Goat Head & Goat Leg (Paaya)", "Goat Head & Paaya") : p.category)}</td>
             <td><span class="label-black label-black--sm">${escapeHTML(boneShortLabel(p.boneType))}</span></td>
             <td>${escapeHTML(w.label)}</td>
             <td><span class="table-price-pill">${formatINR(w.price)}</span></td>
@@ -586,7 +585,7 @@
     state.dropdownActiveIdx = -1;
 
     if (!q) {
-      const popular = ["Boneless Chicken", "Curry Cut", "Rohu Fish", "Surmai", "Tiger Prawns", "Mutton Curry", "Mutton Keema", "With Bone"];
+      const popular = ["Boneless Chicken", "Curry Cut", "Roasted Goat Head", "Paaya", "Chicken Keema", "Biryani Cut", "With Bone", "Boneless"];
       el.searchDropdown.innerHTML = `
         <div class="search-dd__head">
           <span>Popular Searches</span>
@@ -604,7 +603,7 @@
       el.searchDropdown.innerHTML = `
         <div class="search-dd__empty">
           <strong>No cuts match “${escapeHTML(q)}”.</strong><br />
-          Try: chicken, fish, mutton, boneless, bone, rohu, prawns, or keema.
+          Try: chicken, roasted goat head, paaya, boneless, bone, biryani, or keema.
         </div>
       `;
       return;
@@ -700,7 +699,7 @@
         <div class="empty-state" style="margin-top:20px;">
           <span class="label-black">EMPTY BASKET</span>
           <h3 style="margin-top:10px;">Your meat basket is empty</h3>
-          <p>Browse our fresh chicken, fish, and mutton cuts — pick With Bone or Boneless.</p>
+          <p>Browse our fresh chicken, roasted goat head, and paaya cuts — pick With Bone or Boneless.</p>
           <button type="button" class="btn btn-tangerine btn-sm" id="empty-cart-shop-btn">Start Shopping</button>
         </div>
       `;
@@ -994,7 +993,7 @@
   function resetFilters() {
     state.category = "all";
     state.globalBone = "all";
-    state.sectionBone = { chicken: "all", fish: "all", mutton: "all", combos: "all" };
+    state.sectionBone = { chicken: "all", specials: "all", combos: "all" };
     state.search = "";
     state.maxPrice = null;
     state.savedOnly = false;

@@ -1,5 +1,6 @@
 /* ==========================================================================
    RedCut Product Catalog, Delivery Zones & Promo Codes
+   Categories: Fresh Chicken, Roasted Goat Head & Goat Leg (Paaya), Combos.
    Prices are realistic, fair everyday Indian retail rates (in INR ₹).
    ========================================================================== */
 
@@ -12,22 +13,16 @@ window.REDCUT_DATA = {
       subtitle: "Antibiotic-free tender poultry, cleaned & trimmed to order. Toggle With Bone or Boneless anytime."
     },
     {
-      id: "fish",
-      kicker: "02 / FISH & SEAFOOD",
-      title: "Daily-Catch Fish & Prawns",
-      subtitle: "Freshwater and coastal catch, descaled, gutted, and chilled at 0–4°C. Whole bone-in cuts or clean fillets."
-    },
-    {
-      id: "mutton",
-      kicker: "03 / MUTTON",
-      title: "Tender Goat Mutton",
-      subtitle: "Pasture-raised young goat meat cut for slow curries, biryani, soups, or fast boneless recipes."
+      id: "specials",
+      kicker: "02 / GOAT HEAD & PAAYA",
+      title: "Roasted Goat Head & Goat Leg (Paaya)",
+      subtitle: "Flame-roasted goat head (mundi) and cleanly scraped goat legs (paaya), freshly chopped for rich soups and curries."
     },
     {
       id: "combos",
-      kicker: "04 / VALUE COMBOS",
-      title: "Family Value Combos",
-      subtitle: "Curated money-saving raw meat packs with bundled discounts — clearly labeled bone-in, boneless, or mixed."
+      kicker: "03 / VALUE COMBOS",
+      title: "Chicken Value Combos",
+      subtitle: "Curated money-saving packs with bundled discounts — clearly labeled bone-in + boneless or 100% boneless."
     }
   ],
 
@@ -186,289 +181,97 @@ window.REDCUT_DATA = {
       ]
     },
 
-    // ==================== FISH & SEAFOOD (6 CUTS: 3 WITH BONE, 3 BONELESS) ====================
+    // ==================== GOAT HEAD & PAAYA (2 SPECIALTY BONE-IN CUTS) ====================
     {
-      id: "fish-rohu-bone",
-      name: "Rohu Bengali Cut",
-      category: "fish",
+      id: "goat-head-roasted",
+      name: "Roasted Goat Head (Mundi)",
+      category: "specials",
       boneType: "bone-in",
-      cutStyle: "Steaks",
-      badge: "FRESH CATCH",
-      image: "./assets/fish-rohu-bone.jpg",
-      description: "Descaled freshwater Rohu sliced neatly into center-bone steaks with firm, sweet white flesh.",
-      piecesInfo: "5–7 steaks · Serves 2–3",
+      cutStyle: "Roasted Cut",
+      badge: "FLAME ROASTED",
+      image: "./assets/roasted-goat-head.jpg",
+      description: "Flame-singed and thoroughly cleaned goat head, chopped neatly into curry-ready bone-in pieces with smoky aroma.",
+      piecesInfo: "Half (~500g) or Full (~1kg) · Cleaned & chopped",
       proteinPer100g: 19,
-      caloriesPer100g: 112,
-      cookTime: "15–18 mins",
-      bestFor: "Mustard macher jhol, fish curry, tawa fry",
-      defaultWeight: 500,
-      pairId: "fish-basa-boneless",
-      pairLabel: "Boneless Basa Fillet",
-      tags: ["fish", "rohu", "seafood", "bengali", "curry", "bone", "bone-in", "with bone", "freshwater", "steaks"],
-      weights: [
-        { grams: 500, label: "500g", price: 199, mrp: 239 },
-        { grams: 1000, label: "1kg", price: 385, mrp: 478 }
-      ]
-    },
-    {
-      id: "fish-surmai-bone",
-      name: "Surmai (King Fish) Steaks",
-      category: "fish",
-      boneType: "bone-in",
-      cutStyle: "Thick Steaks",
-      badge: "COASTAL PICK",
-      image: "./assets/fish-surmai-bone.jpg",
-      description: "Premium sea-caught Seer fish steaks with a single clean center bone — prized for flaky, buttery taste.",
-      piecesInfo: "3–5 steaks · Serves 2–3",
-      proteinPer100g: 21,
-      caloriesPer100g: 138,
-      cookTime: "12–15 mins",
-      bestFor: "Rava fish fry, Malvani curry, grilled steak",
-      defaultWeight: 500,
-      pairId: "fish-tilapia-boneless",
-      pairLabel: "Boneless Tilapia Fillet",
-      tags: ["fish", "surmai", "king fish", "seer", "seafood", "bone", "bone-in", "with bone", "steak", "fry"],
-      weights: [
-        { grams: 250, label: "250g", price: 205, mrp: 235 },
-        { grams: 500, label: "500g", price: 389, mrp: 449 },
-        { grams: 1000, label: "1kg", price: 749, mrp: 898 }
-      ]
-    },
-    {
-      id: "fish-pomfret-whole",
-      name: "Silver Pomfret (Whole Cleaned)",
-      category: "fish",
-      boneType: "bone-in",
-      cutStyle: "Whole Cleaned",
-      badge: "SEA CATCH",
-      image: "./assets/fish-pomfret-whole.jpg",
-      description: "Gutted, fin-trimmed whole silver pomfret with delicate buttery meat and soft center bone.",
-      piecesInfo: "2 medium whole fish · Serves 2",
-      proteinPer100g: 20,
-      caloriesPer100g: 126,
-      cookTime: "12–16 mins",
-      bestFor: "Goan masala fry, tandoori pomfret, steamed ginger fish",
-      defaultWeight: 500,
-      pairId: null,
-      pairLabel: null,
-      tags: ["fish", "pomfret", "whole", "seafood", "bone", "bone-in", "with bone", "fry", "coastal"],
-      weights: [
-        { grams: 500, label: "500g", price: 449, mrp: 520 },
-        { grams: 1000, label: "1kg", price: 869, mrp: 1040 }
-      ]
-    },
-    {
-      id: "fish-basa-boneless",
-      name: "Basa White Fish Fillet",
-      category: "fish",
-      boneType: "boneless",
-      cutStyle: "Fillet",
-      badge: "NO BONES",
-      image: "./assets/fish-basa-boneless.jpg",
-      description: "Mild, silky boneless white fish fillets — zero pin bones, loved by kids and great for pan-searing.",
-      piecesInfo: "3–4 fillets · Serves 2–3",
-      proteinPer100g: 18,
-      caloriesPer100g: 98,
-      cookTime: "8–10 mins",
-      bestFor: "Fish & chips, lemon butter fillet, fish fingers, curry",
-      defaultWeight: 500,
-      pairId: "fish-rohu-bone",
-      pairLabel: "With-Bone Rohu Steaks",
-      tags: ["fish", "basa", "fillet", "boneless", "seafood", "kids", "fry", "baked", "curry"],
-      weights: [
-        { grams: 250, label: "250g", price: 132, mrp: 159 },
-        { grams: 500, label: "500g", price: 249, mrp: 299 },
-        { grams: 1000, label: "1kg", price: 479, mrp: 598 }
-      ]
-    },
-    {
-      id: "fish-tilapia-boneless",
-      name: "Tilapia Fillet (Skinless)",
-      category: "fish",
-      boneType: "boneless",
-      cutStyle: "Fillet",
-      badge: "VALUE PICK",
-      image: "./assets/fish-tilapia-boneless.jpg",
-      description: "Firm, lean boneless fillets with clean mild flavor. Budget-friendly high-protein seafood staple.",
-      piecesInfo: "3–5 fillets · Serves 2–3",
-      proteinPer100g: 22,
-      caloriesPer100g: 104,
-      cookTime: "8–12 mins",
-      bestFor: "Pan-seared fillets, fish tacos, tikka skewers",
-      defaultWeight: 500,
-      pairId: "fish-surmai-bone",
-      pairLabel: "With-Bone Surmai Steaks",
-      tags: ["fish", "tilapia", "fillet", "boneless", "seafood", "lean", "protein", "tawa", "curry"],
-      weights: [
-        { grams: 250, label: "250g", price: 118, mrp: 139 },
-        { grams: 500, label: "500g", price: 219, mrp: 259 },
-        { grams: 1000, label: "1kg", price: 419, mrp: 518 }
-      ]
-    },
-    {
-      id: "fish-prawns-boneless",
-      name: "Tiger Prawns (Cleaned & Deveined)",
-      category: "fish",
-      boneType: "boneless",
-      cutStyle: "Deveined",
-      badge: "READY TO COOK",
-      image: "./assets/fish-prawns-boneless.jpg",
-      description: "Shells removed and fully deveined medium-large prawns. Sweet, snappy bite with zero cleaning hassle.",
-      piecesInfo: "18–24 prawns per 250g · Serves 2",
-      proteinPer100g: 24,
-      caloriesPer100g: 99,
-      cookTime: "6–8 mins",
-      bestFor: "Garlic butter prawns, prawn masala, biryani, chilli fry",
-      defaultWeight: 250,
-      pairId: null,
-      pairLabel: null,
-      tags: ["prawns", "shrimp", "tiger prawns", "fish", "seafood", "boneless", "deveined", "cleaned", "fry", "curry"],
-      weights: [
-        { grams: 250, label: "250g", price: 329, mrp: 389 },
-        { grams: 500, label: "500g", price: 629, mrp: 778 }
-      ]
-    },
-
-    // ==================== MUTTON (4 CUTS: 2 WITH BONE, 2 BONELESS) ====================
-    {
-      id: "mut-curry-bone",
-      name: "Goat Mutton Curry Cut",
-      category: "mutton",
-      boneType: "bone-in",
-      cutStyle: "Curry Cut",
-      badge: "BESTSELLER",
-      image: "./assets/mutton-curry-bone.jpg",
-      description: "Prime mix of young goat shoulder, rib, and leg bone-in cuts for rich, authentic gravies and biryani.",
-      piecesInfo: "10–14 pieces · Serves 3",
-      proteinPer100g: 22,
-      caloriesPer100g: 215,
+      caloriesPer100g: 185,
       cookTime: "40–50 mins",
-      bestFor: "Mutton curry, rogan josh, biryani, kosha mangsho",
+      bestFor: "Head curry (mundi masala), pepper fry, spicy broth, Sunday special",
       defaultWeight: 500,
-      pairId: "mut-boneless",
-      pairLabel: "Boneless Goat Chunks",
-      tags: ["mutton", "goat", "curry", "bone", "bone-in", "with bone", "biryani", "rogan josh", "sunday"],
+      pairId: "goat-leg-paaya",
+      pairLabel: "Goat Leg (Paaya)",
+      tags: ["roasted", "goat", "head", "goat head", "mundi", "bheja", "singed", "smoked", "bone", "bone-in", "with bone", "curry", "masala", "soup"],
       weights: [
-        { grams: 250, label: "250g", price: 209, mrp: 235 },
-        { grams: 500, label: "500g", price: 399, mrp: 449 },
-        { grams: 1000, label: "1kg", price: 779, mrp: 898 }
+        { grams: 500, label: "500g (Half)", price: 249, mrp: 299 },
+        { grams: 1000, label: "1kg (Full)", price: 469, mrp: 549 }
       ]
     },
     {
-      id: "mut-soup-bones",
-      name: "Goat Soup Bones / Paya Cut",
-      category: "mutton",
+      id: "goat-leg-paaya",
+      name: "Goat Leg (Paaya)",
+      category: "specials",
       boneType: "bone-in",
-      cutStyle: "Marrow Bones",
-      badge: "BUDGET PICK",
-      image: "./assets/mutton-soup-bones.jpg",
-      description: "Cleanly sawed marrow-rich goat bones with tender meat trim for hearty broths, paya, and bone stock.",
-      piecesInfo: "6–8 pieces · Serves 3–4",
-      proteinPer100g: 15,
-      caloriesPer100g: 140,
-      cookTime: "50–60 mins",
-      bestFor: "Paya soup, mutton stock, yakhni broth",
+      cutStyle: "Paaya Trotters",
+      badge: "SLOW-COOK CUT",
+      image: "./assets/goat-paaya-legs.jpg",
+      description: "Freshly flame-singed, scraped, and trimmed goat legs (paaya) — rich in natural collagen & marrow for hearty soups.",
+      piecesInfo: "Set of 4 legs (~500g) · Cleaned & cut",
+      proteinPer100g: 16,
+      caloriesPer100g: 145,
+      cookTime: "55–70 mins",
+      bestFor: "Paaya soup, Hyderabadi nahari, Kashmiri soup, bone broth",
       defaultWeight: 500,
-      pairId: null,
-      pairLabel: null,
-      tags: ["mutton", "goat", "soup", "paya", "bone", "bones", "marrow", "bone-in", "with bone", "yakhni"],
+      pairId: "goat-head-roasted",
+      pairLabel: "Roasted Goat Head",
+      tags: ["paaya", "paya", "goat", "leg", "goat leg", "trotters", "hooves", "soup", "broth", "nihari", "bone", "bone-in", "with bone", "marrow"],
       weights: [
-        { grams: 500, label: "500g", price: 229, mrp: 269 },
-        { grams: 1000, label: "1kg", price: 439, mrp: 538 }
-      ]
-    },
-    {
-      id: "mut-boneless",
-      name: "Goat Boneless Curry Chunks",
-      category: "mutton",
-      boneType: "boneless",
-      cutStyle: "Boneless Cubes",
-      badge: "ZERO BONE",
-      image: "./assets/mutton-boneless.svg",
-      description: "Hand-selected lean goat shoulder and leg pieces trimmed completely boneless for fork-tender dishes.",
-      piecesInfo: "14–18 cubes · Serves 3",
-      proteinPer100g: 25,
-      caloriesPer100g: 192,
-      cookTime: "30–40 mins",
-      bestFor: "Boneless mutton sukka, kebabs, bhuna gosht",
-      defaultWeight: 500,
-      pairId: "mut-curry-bone",
-      pairLabel: "With-Bone Curry Cut",
-      tags: ["mutton", "goat", "boneless", "chunks", "cubes", "sukka", "bhuna", "kebab"],
-      weights: [
-        { grams: 250, label: "250g", price: 249, mrp: 279 },
-        { grams: 500, label: "500g", price: 479, mrp: 539 },
-        { grams: 1000, label: "1kg", price: 929, mrp: 1078 }
-      ]
-    },
-    {
-      id: "mut-keema",
-      name: "Goat Mutton Keema (Mince)",
-      category: "mutton",
-      boneType: "boneless",
-      cutStyle: "Fine Mince",
-      badge: "FRESH MINCE",
-      image: "./assets/mutton-keema.svg",
-      description: "Freshly ground boneless goat meat with balanced lean-to-fat ratio for melt-in-mouth kebabs & kheema pav.",
-      piecesInfo: "Finely minced · Serves 3",
-      proteinPer100g: 24,
-      caloriesPer100g: 205,
-      cookTime: "18–22 mins",
-      bestFor: "Keema pav, shami kebab, kofta curry, samosa",
-      defaultWeight: 500,
-      pairId: null,
-      pairLabel: null,
-      tags: ["mutton", "goat", "keema", "mince", "boneless", "kebab", "pav", "kofta"],
-      weights: [
-        { grams: 250, label: "250g", price: 239, mrp: 269 },
-        { grams: 500, label: "500g", price: 459, mrp: 519 },
-        { grams: 1000, label: "1kg", price: 889, mrp: 1038 }
+        { grams: 500, label: "4 Legs (~500g)", price: 259, mrp: 309 },
+        { grams: 1000, label: "8 Legs (~1kg)", price: 499, mrp: 599 }
       ]
     },
 
-    // ==================== VALUE COMBOS (2 PACKS: 1 MIXED, 1 BONELESS) ====================
+    // ==================== CHICKEN VALUE COMBOS (2 PACKS) ====================
     {
-      id: "cmb-family-trio",
-      name: "Family Trio Feast Pack",
+      id: "cmb-chicken-duo",
+      name: "Chicken Bone + Boneless Duo Pack",
       category: "combos",
       boneType: "mixed",
       cutStyle: "Mixed Combo",
-      badge: "SAVE ₹128",
-      image: "./assets/combo-pack.jpg",
-      description: "Includes Chicken Curry Cut (500g, Bone-in) + Rohu Steaks (500g, Bone-in) + Cleaned Tiger Prawns (250g, Boneless).",
-      piecesInfo: "3 sealed trays · 1.25kg total",
-      proteinPer100g: 21,
-      caloriesPer100g: 132,
-      cookTime: "Ready to cook",
-      bestFor: "Weekend family lunch, dinner hosting",
-      defaultWeight: 1250,
-      pairId: "cmb-boneless-prep",
+      badge: "SAVE ₹89",
+      image: "./assets/chicken-combo-duo.jpg",
+      description: "Includes Chicken Curry Cut (500g, With Bone) + Chicken Breast Fillet (500g, Boneless). Great for curry & grill nights.",
+      piecesInfo: "2 sealed trays · 1kg total",
+      proteinPer100g: 24,
+      caloriesPer100g: 142,
+      cookTime: "12–30 mins",
+      bestFor: "Weekend chicken curry + quick weekday protein meals",
+      defaultWeight: 1000,
+      pairId: "cmb-chicken-protein",
       pairLabel: "100% Boneless Combo",
-      tags: ["combo", "value", "pack", "chicken", "fish", "prawns", "family", "mixed", "bone", "boneless", "offer"],
+      tags: ["combo", "value", "pack", "chicken", "duo", "family", "mixed", "bone", "boneless", "offer"],
       weights: [
-        { grams: 1250, label: "1.25kg Pack", price: 549, mrp: 677 }
+        { grams: 1000, label: "1kg Pack", price: 349, mrp: 438 }
       ]
     },
     {
-      id: "cmb-boneless-prep",
-      name: "Boneless Protein Prep Pack",
+      id: "cmb-chicken-protein",
+      name: "Boneless Chicken Protein Pack",
       category: "combos",
       boneType: "boneless",
       cutStyle: "Boneless Combo",
-      badge: "SAVE ₹89",
-      image: "./assets/combo-boneless-protein.jpg",
-      description: "Includes Chicken Breast Fillet (500g, Boneless) + Basa White Fish Fillet (500g, Boneless). Zero bones, high protein.",
+      badge: "SAVE ₹95",
+      image: "./assets/chicken-protein-pack.jpg",
+      description: "Includes Chicken Breast Fillet (500g, Boneless) + Chicken Thigh Tikka Cubes (500g, Boneless). Zero bones, high protein.",
       piecesInfo: "2 sealed trays · 1kg total",
-      proteinPer100g: 23,
-      caloriesPer100g: 109,
-      cookTime: "10–14 mins",
-      bestFor: "Weekly fitness meal prep, quick dinners, kids",
+      proteinPer100g: 25,
+      caloriesPer100g: 139,
+      cookTime: "10–16 mins",
+      bestFor: "Weekly fitness meal prep, tikka nights, kids' meals",
       defaultWeight: 1000,
-      pairId: "cmb-family-trio",
-      pairLabel: "Family Trio Pack",
-      tags: ["combo", "value", "pack", "boneless", "protein", "chicken", "fish", "basa", "breast", "diet", "gym"],
+      pairId: "cmb-chicken-duo",
+      pairLabel: "Bone + Boneless Duo",
+      tags: ["combo", "value", "pack", "boneless", "protein", "chicken", "breast", "thigh", "tikka", "gym", "diet"],
       weights: [
-        { grams: 1000, label: "1kg Pack", price: 439, mrp: 528 }
+        { grams: 1000, label: "1kg Pack", price: 429, mrp: 524 }
       ]
     }
   ]

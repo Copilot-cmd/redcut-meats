@@ -1,5 +1,5 @@
 /* RedCut Offline-Ready Service Worker (relative paths for GitHub Pages subpath) */
-const CACHE_NAME = "redcut-v1";
+const CACHE_NAME = "redcut-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",

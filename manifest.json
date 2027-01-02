@@ -1,7 +1,7 @@
 {
   "name": "RedCut — Fresh Raw Meat",
   "short_name": "RedCut",
-  "description": "Order fresh chilled chicken, fish, seafood, and goat mutton — With Bone or Boneless — at fair, clearly labeled prices.",
+  "description": "Order fresh chilled chicken (bone-in & boneless), flame-roasted goat head (mundi), and goat leg (paaya) at fair, clearly labeled prices.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

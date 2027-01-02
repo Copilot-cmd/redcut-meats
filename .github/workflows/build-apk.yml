@@ -64,7 +64,7 @@ jobs:
           tag_name: latest
           name: "RedCut Fresh Meat — Latest Android APK"
           body: |
-            Automated Android APK build of **RedCut — Fresh Raw Chicken, Fish & Mutton**.
+            Automated Android APK build of **RedCut — Fresh Chicken, Roasted Goat Head & Paaya**.
 
             **How to install on Android:**
             1. Download `RedCut-Fresh-Meat.apk` below.
